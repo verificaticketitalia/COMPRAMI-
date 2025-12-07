@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profilo - COMPRAMI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Il tuo profilo</h1>
+
+  <label>Foto Profilo</label>
+  <input type="file" id="foto">
+
+  <label>Nome utente</label>
+  <input type="text" id="username" placeholder="Inserisci il nome">
+
+  <label>Numero</label>
+  <input type="text" id="numero" placeholder="Numero del cliente">
+
+  <label>Posizione</label>
+  <input type="text" id="posizione" placeholder="Posizione / città">
+
+  <button id="save-profile" class="btn-red">Salva Profilo</button>
+
+  <h2>Pagamento & Rimborso</h2>
+
+  <button id="btn-pay" class="btn-black">Paga ora</button>
+
+  <button id="btn-refund" class="btn-grey">Richiedi Rimborso</button>
+
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
